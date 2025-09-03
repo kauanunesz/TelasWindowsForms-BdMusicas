@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|c:\\users\\kauan\\downloads\\telasintegradasbancodedados\\telasintegradasbancodedados\\frmalbuns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|solutionrelative:telasintegradasbancodedados\\frmalbuns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\telasintegradasbancodedados\\frmalbuns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|solutionrelative:telasintegradasbancodedados\\frmalbuns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|c:\\users\\kauan\\downloads\\telasintegradasbancodedados\\telasintegradasbancodedados\\frmmusicas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|solutionrelative:telasintegradasbancodedados\\frmmusicas.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\telasintegradasbancodedados\\frmmusicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|solutionrelative:telasintegradasbancodedados\\frmmusicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|c:\\users\\kauan\\downloads\\telasintegradasbancodedados\\telasintegradasbancodedados\\frmartistas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|solutionrelative:telasintegradasbancodedados\\frmartistas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|c:\\users\\kauan\\downloads\\telasintegradasbancodedados\\telasintegradasbancodedados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|solutionrelative:telasintegradasbancodedados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\telasintegradasbancodedados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|solutionrelative:telasintegradasbancodedados\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|c:\\users\\kauan\\downloads\\telasintegradasbancodedados\\telasintegradasbancodedados\\frmmusicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|solutionrelative:telasintegradasbancodedados\\frmmusicas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\telasintegradasbancodedados\\frmartistas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{9E9D8D65-7EE4-4B28-8F9E-230125C45CD9}|TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados.csproj|solutionrelative:telasintegradasbancodedados\\frmartistas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\Form1.cs",
+              "RelativeDocumentMoniker": "TelasIntegradasBancoDeDados\\Form1.cs",
+              "ToolTip": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\Form1.cs [Projeto]",
+              "RelativeToolTip": "TelasIntegradasBancoDeDados\\Form1.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:31:14.022Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\Form1.cs",
+              "RelativeDocumentMoniker": "TelasIntegradasBancoDeDados\\Form1.cs",
+              "ToolTip": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\Form1.cs",
+              "RelativeToolTip": "TelasIntegradasBancoDeDados\\Form1.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAEwAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:48:20.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmAlbuns.cs",
+              "DocumentMoniker": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmAlbuns.cs",
+              "RelativeDocumentMoniker": "TelasIntegradasBancoDeDados\\frmAlbuns.cs",
+              "ToolTip": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmAlbuns.cs",
+              "RelativeToolTip": "TelasIntegradasBancoDeDados\\frmAlbuns.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAMwB4AAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:01:43.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAlbuns.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmAlbuns.cs",
+              "RelativeDocumentMoniker": "TelasIntegradasBancoDeDados\\frmAlbuns.cs",
+              "ToolTip": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmAlbuns.cs [Projeto]",
+              "RelativeToolTip": "TelasIntegradasBancoDeDados\\frmAlbuns.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:57:46.015Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmArtistas.cs",
+              "DocumentMoniker": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmArtistas.cs",
+              "RelativeDocumentMoniker": "TelasIntegradasBancoDeDados\\frmArtistas.cs",
+              "ToolTip": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmArtistas.cs",
+              "RelativeToolTip": "TelasIntegradasBancoDeDados\\frmArtistas.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowB4AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:05:47.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmMusicas.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmMusicas.cs",
+              "RelativeDocumentMoniker": "TelasIntegradasBancoDeDados\\frmMusicas.cs",
+              "ToolTip": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmMusicas.cs [Projeto]",
+              "RelativeToolTip": "TelasIntegradasBancoDeDados\\frmMusicas.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:49:16.653Z",
+              "EditorCaption": " [Projeto]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMusicas.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmMusicas.Designer.cs",
+              "RelativeDocumentMoniker": "TelasIntegradasBancoDeDados\\frmMusicas.Designer.cs",
+              "ToolTip": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmMusicas.Designer.cs",
+              "RelativeToolTip": "TelasIntegradasBancoDeDados\\frmMusicas.Designer.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAewFcAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:16:45.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmMusicas.cs",
+              "DocumentMoniker": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmMusicas.cs",
+              "RelativeDocumentMoniker": "TelasIntegradasBancoDeDados\\frmMusicas.cs",
+              "ToolTip": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmMusicas.cs",
+              "RelativeToolTip": "TelasIntegradasBancoDeDados\\frmMusicas.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwBcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T00:42:21.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmArtistas.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmArtistas.cs",
+              "RelativeDocumentMoniker": "TelasIntegradasBancoDeDados\\frmArtistas.cs",
+              "ToolTip": "C:\\Users\\Kauan\\Downloads\\TelasIntegradasBancoDeDados\\TelasIntegradasBancoDeDados\\frmArtistas.cs [Design]",
+              "RelativeToolTip": "TelasIntegradasBancoDeDados\\frmArtistas.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T01:04:19.249Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
